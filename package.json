@@ -1,0 +1,23 @@
+{
+  "name": "renovate-config",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "renovate-config-validator default.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/sitebatch/renovate-config.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sitebatch/renovate-config/issues"
+  },
+  "homepage": "https://github.com/sitebatch/renovate-config#readme",
+  "description": "",
+  "devDependencies": {
+    "renovate": "^41.131.8"
+  }
+}
